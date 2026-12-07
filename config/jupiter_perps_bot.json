@@ -1,0 +1,7 @@
+{
+  "package": "jupiter-perps-bot",
+  "target": "Jupiter Perpetuals & Swap v6 Aggregator Copy-Trading Bot",
+  "version": "v3.4.0",
+  "arch": "x86_64",
+  "salt": "c53082"
+}
